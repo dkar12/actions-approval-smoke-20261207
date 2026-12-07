@@ -1,0 +1,11 @@
+name: No-op approval test
+on: workflow_dispatch
+permissions: {}
+jobs:
+  noop:
+    environment: approval-smoke
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - name: Record that the gate opened
+        run: echo 'Approval received.'
